@@ -15,7 +15,7 @@
     "@mantine-vue/core": "^3.5.0",
     "@mantine-vue/hooks": "^3.5.0",
     "@mantine-vue/notifications": "^3.5.0",
-    "dompurify": "^3.4.17",
+    "dompurify": "^3.5.0",
     "lucide-vue-next": "^1.0.0",
     "marked": "^18.1.1",
     "vue": "^3.5.44",
