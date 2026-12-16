@@ -34,7 +34,7 @@ public sealed class McpTools(BoardService service, IHttpContextAccessor accessor
         [Description("Required work specification: context, expected behavior and acceptance criteria; not a progress or completion announcement.")] string description,
         [Description("Required 1 to 8 lowercase software-work categories: bug, feature, design, docs, refactor, test, chore, research.")] string[] tags,
         [Description("Optional checklist. Add one subtask for each distinct actionable stage when the work has multiple stages; use separate tickets for independently deliverable work.")] McpSubtaskRequest[]? subtasks = null,
-        [Description("Optional priority: low, normal, high or urgent. Defaults to normal.")] string priority = "normal") => service.CreateTicket(boardId, PrepareCreate(new(title, columnId, description, tags, subtasks, priority)), User);
+        [Description("Optional priority: low, normal, high or urgent. Omit or null to keep normal.")] string? priority = null) => service.CreateTicket(boardId, PrepareCreate(new(title, columnId, description, tags, subtasks, priority)), User);
 
     [McpServerTool(Name = "create_tickets"), Description("Atomically insert 1 to 100 tickets in one accessible board. EVERY item requires title, columnId, nonblank description (max 12000 characters) and 1 to 8 appropriate tags. Each ticket may specify priority low, normal, high or urgent; it defaults to normal. Add subtasks to an item for its distinct actionable stages when the work has multiple stages. Any invalid item, including an invalid priority, rolls back the entire batch. Results follow input order. " + ContentGuidance + " " + TagGuidance)]
     public Ticket[] CreateTickets(string boardId, McpCreateTicketRequest[] tickets)
@@ -182,6 +182,6 @@ public sealed class McpTools(BoardService service, IHttpContextAccessor accessor
             }
         }
         var requests = subtasks.Select(subtask => new SubtaskRequest(Guid.NewGuid().ToString("N"), subtask.Title.Trim(), false)).ToArray();
-        return new(ticket.Title, ticket.ColumnId, BoardService.Text(ticket.Description, 12000), ticket.Tags, Subtasks: requests, Priority: ticket.Priority);
+        return new(ticket.Title, ticket.ColumnId, BoardService.Text(ticket.Description, 12000), ticket.Tags, Subtasks: requests, Priority: ticket.Priority ?? "normal");
     }
 }
