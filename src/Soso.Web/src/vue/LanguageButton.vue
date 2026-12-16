@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { ref } from 'vue';
 import { Button, Popover, PopoverDropdown, PopoverTarget, Stack } from '@mantine-vue/core';
-import { Languages } from 'lucide-vue-next';
+import { Languages } from '@lucide/vue';
 import IconButton from './IconButton.vue';
 import { useLanguage } from './language';
 

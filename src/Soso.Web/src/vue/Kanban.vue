@@ -2,7 +2,7 @@
 import { reactive, ref, watch } from 'vue';
 import draggable from 'vuedraggable';
 import { ActionIcon, Tooltip } from '@mantine-vue/core';
-import { Archive, Plus } from 'lucide-vue-next';
+import { Archive, Plus } from '@lucide/vue';
 import type { BoardData, Column, Ticket } from '../api';
 import TicketCard, { type CardNavKey } from './TicketCard.vue';
 import { useLanguage } from './language';

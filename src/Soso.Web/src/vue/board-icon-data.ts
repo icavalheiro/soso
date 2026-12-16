@@ -1,4 +1,4 @@
-import { BookOpen, Briefcase, CalendarDays, Code, Columns3, Coffee, Dumbbell, GraduationCap, Heart, House, Leaf, Lightbulb, Music, Plane, Rocket, ShoppingCart, Star, Target, Users, Wallet } from 'lucide-vue-next';
+import { BookOpen, Briefcase, CalendarDays, Code, Columns3, Coffee, Dumbbell, GraduationCap, Heart, House, Leaf, Lightbulb, Music, Plane, Rocket, ShoppingCart, Star, Target, Users, Wallet } from '@lucide/vue';
 import { useComputedColorScheme, useMantineTheme } from '@mantine-vue/core';
 import { computed, toValue, type Component, type ComputedRef, type MaybeRefOrGetter } from 'vue';
 

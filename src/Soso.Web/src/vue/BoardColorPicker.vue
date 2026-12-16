@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { computed } from 'vue';
 import { ActionIcon, Stack, Text, Tooltip, ColorSwatch, useMantineTheme, useComputedColorScheme } from '@mantine-vue/core';
-import { Check } from 'lucide-vue-next';
+import { Check } from '@lucide/vue';
 import { boardColors } from './board-icon-data';
 
 const props = defineProps<{ value: string; onChange: ( value: string ) => void }>();

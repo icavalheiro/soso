@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { ref } from 'vue';
 import { Button, Group, Modal, Slider, Stack, Text } from '@mantine-vue/core';
-import { RotateCcw, Save } from 'lucide-vue-next';
+import { RotateCcw, Save } from '@lucide/vue';
 import ImageCropper, { type CropArea } from './ImageCropper.vue';
 import { reportError } from './feedback';
 

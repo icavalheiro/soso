@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { onMounted, ref } from 'vue';
 import { ActionIcon, Avatar, Badge, Button, Checkbox, Group, Modal, MultiSelect, PasswordInput, Stack, Tabs, TabsList, TabsPanel, TabsTab, Text, TextInput, Tooltip } from '@mantine-vue/core';
-import { Plus, Save, Settings } from 'lucide-vue-next';
+import { Plus, Save, Settings } from '@lucide/vue';
 import { api, imageUrl } from '../api';
 import type { Account, Board } from '../api';
 import { reportError } from './feedback';

@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { ref } from 'vue';
 import { Button, Group, PasswordInput, Stack, Text, TextInput } from '@mantine-vue/core';
-import { Moon, Sun } from 'lucide-vue-next';
+import { Moon, Sun } from '@lucide/vue';
 import { useComputedColorScheme, useMantineColorScheme } from '@mantine-vue/core';
 import { api, refreshCsrf } from '../api';
 import type { Account } from '../api';

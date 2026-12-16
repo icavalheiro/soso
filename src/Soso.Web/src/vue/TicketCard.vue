@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { computed } from 'vue';
 import { Avatar, Badge, Group, Progress, Tooltip } from '@mantine-vue/core';
-import { Check, CheckSquare, MessageSquare, CalendarDays, GripVertical } from 'lucide-vue-next';
+import { Check, CheckSquare, MessageSquare, CalendarDays, GripVertical } from '@lucide/vue';
 import { imageUrl, tags, ticketKey } from '../api';
 import type { BoardData, Ticket } from '../api';
 import MarkdownText from './MarkdownText.vue';

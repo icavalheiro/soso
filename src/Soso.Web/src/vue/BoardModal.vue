@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { computed, onMounted, ref } from 'vue';
 import { ActionIcon, Button, Checkbox, Group, Modal, MultiSelect, Stack, Text, Textarea, TextInput, Tooltip } from '@mantine-vue/core';
-import { ArrowDown, ArrowUp, Plus, Save, Trash2 } from 'lucide-vue-next';
+import { ArrowDown, ArrowUp, Plus, Save, Trash2 } from '@lucide/vue';
 import { api, newId } from '../api';
 import type { Board, Column, Person } from '../api';
 import { reportError } from './feedback';

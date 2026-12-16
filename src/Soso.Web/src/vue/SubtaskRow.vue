@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { ActionIcon, Checkbox, Group, TextInput, Tooltip } from '@mantine-vue/core';
-import { GripVertical, Trash2 } from 'lucide-vue-next';
+import { GripVertical, Trash2 } from '@lucide/vue';
 import type { Subtask } from '../api';
 import { useLanguage } from './language';
 

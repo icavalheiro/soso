@@ -2,7 +2,7 @@
 import { nextTick, onMounted, onUnmounted, ref, toRaw, useTemplateRef, watch } from 'vue';
 import draggable from 'vuedraggable';
 import { ActionIcon, Avatar, Button, CopyButton, FileButton, Group, Modal, MultiSelect, Progress, Select, Stack, Text, Textarea, TextInput, Tooltip } from '@mantine-vue/core';
-import { Archive, ArchiveRestore, Check, CheckSquare, ChevronDown, Eye, ImagePlus, MessageSquare, Pencil, Play, Plus, Save, Send, Trash2, Video } from 'lucide-vue-next';
+import { Archive, ArchiveRestore, Check, CheckSquare, ChevronDown, Eye, ImagePlus, MessageSquare, Pencil, Play, Plus, Save, Send, Trash2, Video } from '@lucide/vue';
 import { api, imageUrl, newId, ticketBody, ticketKey, tags, videoThumbnailUrl, videoUrl } from '../api';
 import type { Account, BoardData, Subtask, Ticket } from '../api';
 import { reportError } from './feedback';

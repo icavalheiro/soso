@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { computed, ref } from 'vue';
 import { ActionIcon, Badge, Button, Group, MultiSelect, Stack, Text, Tooltip } from '@mantine-vue/core';
-import { Save, Trash2 } from 'lucide-vue-next';
+import { Save, Trash2 } from '@lucide/vue';
 import type { Board, Token } from '../api';
 
 const props = defineProps<{

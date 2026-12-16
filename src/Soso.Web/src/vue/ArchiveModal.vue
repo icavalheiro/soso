@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { computed, ref } from 'vue';
 import { ActionIcon, Group, Modal, SegmentedControl, Stack, Text, TextInput, Tooltip } from '@mantine-vue/core';
-import { Archive, ArchiveRestore, Search } from 'lucide-vue-next';
+import { Archive, ArchiveRestore, Search } from '@lucide/vue';
 import { api, ticketBody, ticketKey } from '../api';
 import type { BoardData, Ticket } from '../api';
 import { reportError } from './feedback';

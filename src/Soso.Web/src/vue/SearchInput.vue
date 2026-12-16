@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { ref, watch, type ComponentPublicInstance } from 'vue';
 import { TextInput } from '@mantine-vue/core';
-import { Search } from 'lucide-vue-next';
+import { Search } from '@lucide/vue';
 import { useLanguage } from './language';
 
 const props = defineProps<{ onQuery: ( query: string ) => void }>();

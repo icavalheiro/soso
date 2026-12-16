@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { onMounted, ref } from 'vue';
 import { ActionIcon, Alert, Button, CopyButton, Group, Modal, Stack, Text, TextInput, Tooltip } from '@mantine-vue/core';
-import { AlertCircle, Check, Cloud, Copy, Unplug } from 'lucide-vue-next';
+import { AlertCircle, Check, Cloud, Copy, Unplug } from '@lucide/vue';
 import { api } from '../api';
 import { reportError } from './feedback';
 import { useLanguage } from './language';

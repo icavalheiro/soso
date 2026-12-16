@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { computed, onMounted, onUnmounted, ref, watch } from 'vue';
 import { Avatar, AvatarGroup, Badge, Button, Group, Loader, Modal, Select, Stack, Text, Tooltip, useComputedColorScheme, useMantineColorScheme } from '@mantine-vue/core';
-import { Archive, Columns3, LogOut, Moon, PanelLeftClose, PanelLeftOpen, Plus, Settings, SlidersHorizontal, Sun, Users, DatabaseBackup } from 'lucide-vue-next';
+import { Archive, Columns3, LogOut, Moon, PanelLeftClose, PanelLeftOpen, Plus, Settings, SlidersHorizontal, Sun, Users, DatabaseBackup } from '@lucide/vue';
 import { api, ApiError, refreshCsrf, imageUrl, ticketBody, ticketKey, tags, connectBoardEvents, boardPath, slugFromPath } from '../api';
 import type { Account, Board, BoardData, Column, Ticket } from '../api';
 import { reportError } from './feedback';

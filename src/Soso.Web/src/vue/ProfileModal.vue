@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { onMounted, onUnmounted, ref, watch } from 'vue';
 import { ActionIcon, Avatar, Button, CopyButton, FileButton, Group, Modal, PasswordInput, SegmentedControl, Stack, Tabs, TabsList, TabsPanel, TabsTab, Text, Textarea, TextInput, Tooltip, useMantineColorScheme } from '@mantine-vue/core';
-import { Check, Copy, ImagePlus, KeyRound, Plus, Save, Settings, Shield, Unplug } from 'lucide-vue-next';
+import { Check, Copy, ImagePlus, KeyRound, Plus, Save, Settings, Shield, Unplug } from '@lucide/vue';
 import { api, imageUrl } from '../api';
 import type { Account, Board, Token } from '../api';
 import { reportError } from './feedback';
