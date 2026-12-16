@@ -1,6 +1,6 @@
-FROM mcr.microsoft.com/dotnet/sdk:10.0@sha256:2fa828c68761b1b8c23d7662dc134421b9d3b59fe1425fdbc80804e390cdb24d
+FROM mcr.microsoft.com/dotnet/sdk:10.0@sha256:8e275ae10c1e25bad09a33afd15ae38a96fb8c7b7183b3a158a35d58e4dd46da
 
-ARG NODE_VERSION=24.15.0
+ARG NODE_VERSION=24.24.0
 ARG TARGETARCH
 ARG DEBIAN_FRONTEND=noninteractive
 
